@@ -1,7 +1,7 @@
 {
   "maj_le": "2026-12-04",
   "note": "Version en ligne de chaque outil, affichée sous sa tuile dans le portail. Mise à jour par l'agent (contrôle de nuit) ou par l'IA qui met un outil en ligne. Outil absent = rien d'affiché.",
-  "portail": "V19",
+  "portail": "V20",
   "outils": {
     "sales.home-vte.com": "V16",
     "expenses.home-vte.com": "V61",
@@ -33,6 +33,7 @@
     "sales.lacantina-lpq.com": "V17",
     "pnl.lacantina-lpq.com": "V16",
     "petty.lacantina-lpq.com": "V25",
-    "costing.lacantina-lpq.com": "V17"
+    "costing.lacantina-lpq.com": "V17",
+    "contrat.asiasafari-laos.com": "V4"
   }
 }
