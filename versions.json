@@ -1,5 +1,5 @@
 {
-  "maj_le": "2026-12-03",
+  "maj_le": "2026-12-04",
   "note": "Version en ligne de chaque outil, affichée sous sa tuile dans le portail. Mise à jour par l'agent (contrôle de nuit) ou par l'IA qui met un outil en ligne. Outil absent = rien d'affiché.",
   "portail": "V19",
   "outils": {
@@ -27,7 +27,7 @@
     "costing.residencebassac.com": "V13",
     "cash.residencebassac.com": "V3",
     "yield.residencebassac.com": "V17",
-    "cdc.ekkalak.com": "V94",
+    "cdc.ekkalak.com": "V95",
     "expansion.pizzayolo.la": "V30",
     "expenses.lacantina-lpq.com": "V15",
     "sales.lacantina-lpq.com": "V17",
