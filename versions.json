@@ -1,5 +1,5 @@
 {
-  "maj_le": "2026-12-12",
+  "maj_le": "2026-12-14",
   "note": "Version en ligne de chaque outil, affichée sous sa tuile dans le portail. Mise à jour par l'agent (contrôle de nuit) ou par l'IA qui met un outil en ligne. Outil absent = rien d'affiché.",
   "portail": "V22",
   "outils": {
@@ -22,7 +22,7 @@
     "kiln.namphak.com": "V14",
     "invoices.residencebassac.com": "V19",
     "expenses.residencebassac.com": "V20",
-    "incomes.residencebassac.com": "V8",
+    "incomes.residencebassac.com": "V9",
     "pnl.residencebassac.com": "V7",
     "costing.residencebassac.com": "V13",
     "cash.residencebassac.com": "V3",
