@@ -1,5 +1,5 @@
 {
-  "maj_le": "2026-12-27",
+  "maj_le": "2026-12-31",
   "note": "Version en ligne de chaque outil, affichée sous sa tuile dans le portail. Mise à jour par l'agent (contrôle de nuit) ou par l'IA qui met un outil en ligne. Outil absent = rien d'affiché.",
   "portail": "V23",
   "outils": {
@@ -9,7 +9,7 @@
     "costing.home-vte.com": "V28",
     "coverage.home-vte.com": "V12",
     "petty.home-vte.com": "V3",
-    "menu.home-vte.com": "V16",
+    "menu.home-vte.com": "V17",
     "sales.pizzayolo.la": "V40",
     "expenses.pizzayolo.la": "V86",
     "pnl.pizzayolo.la": "V42",
