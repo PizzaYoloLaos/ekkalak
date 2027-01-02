@@ -3,7 +3,7 @@
   "note": "Version en ligne de chaque outil, affichée sous sa tuile dans le portail. Mise à jour par l'agent (contrôle de nuit) ou par l'IA qui met un outil en ligne. Outil absent = rien d'affiché.",
   "portail": "V25",
   "outils": {
-    "sales.home-vte.com": "V16",
+    "sales.home-vte.com": "V17",
     "expenses.home-vte.com": "V66",
     "pnl.home-vte.com": "V40",
     "costing.home-vte.com": "V28",
